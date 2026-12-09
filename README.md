@@ -9,6 +9,7 @@ Each folder contains my solution, approach, and any notes that helped me underst
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0001-two-sum/) | Easy |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0130-surrounded-regions](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0130-surrounded-regions/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -20,6 +21,7 @@ Each folder contains my solution, approach, and any notes that helped me underst
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0001-two-sum/) | Easy |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Two Pointers
@@ -89,4 +91,16 @@ Each folder contains my solution, approach, and any notes that helped me underst
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/CalebMulugeta-ui/LeetCode-Questions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 <!---LeetCode Topics End-->
